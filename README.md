@@ -14,10 +14,10 @@ Captures incoming form submissions, logs leads into **Client Leads - Automation 
 4. **Error Alert** — linked in Workflow Settings to notify on failed runs.
 
 ### Demo
-* **Video file:** [project-lead-capture.mp4](./project-1-lead-capture/project-lead-capture.mp4) (14.5 MB, privacy-masked)
+* **Video file:** [project-lead capture.mp4](./project-lead%20capture.mp4) (14.5 MB, privacy-masked)
 
 ### Repository Contents
-* [project-1-lead-capture/lead-capture-auto-reply.json](./project-1-lead-capture/lead-capture-auto-reply.json) — exportable n8n workflow
-* [project-1-lead-capture/project-lead-capture.mp4](./project-1-lead-capture/project-lead-capture.mp4) — walkthrough demo
-* [shared-error-alert/Error Alert.json](./shared-error-alert/Error Alert.json) — reusable error handler (recipient replaced with a placeholder)
+* [project-lead capture.json](./project-lead%20capture.json) — exportable n8n workflow
+* [project-lead capture.mp4](./project-lead%20capture.mp4) — walkthrough demo
+* [Error Alert.json](./Error%20Alert.json) — reusable error handler (recipient replaced with a placeholder)
 
