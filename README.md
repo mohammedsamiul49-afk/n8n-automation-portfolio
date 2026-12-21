@@ -21,5 +21,3 @@ Captures incoming form submissions, logs leads into **Client Leads - Automation 
 * [project-1-lead-capture/project-lead-capture.mp4](./project-1-lead-capture/project-lead-capture.mp4) — walkthrough demo
 * [shared-error-alert/Error Alert.json](./shared-error-alert/Error Alert.json) — reusable error handler (recipient replaced with a placeholder)
 
-## Project 2: AI Inquiry Responder
-*In progress — will be added to this repository next.*
