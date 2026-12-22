@@ -20,4 +20,4 @@ Captures incoming form submissions, logs leads into **Client Leads - Automation 
 * [project-lead capture.json](./project-lead%20capture.json) — exportable n8n workflow
 * [project-lead capture.mp4](./project-lead%20capture.mp4) — walkthrough demo
 * [Error Alert.json](./Error%20Alert.json) — reusable error handler (recipient replaced with a placeholder)
-- **[Project 2: AI Inquiry Responder](project-2-ai-inquiry-responder/)** — Automatically reads incoming form inquiries, drafts a tailored reply with Google Gemini, and sends it via Gmail (wired to shared Error Alert.json).
+- **[Project 2: AI Inquiry Responder](project-2/)** — Automatically reads incoming form inquiries, drafts a tailored reply with Google Gemini, and sends it via Gmail (wired to shared Error Alert.json).
