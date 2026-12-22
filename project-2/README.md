@@ -1,1 +1,1 @@
-- **[Project-2](project-2/)** — Automatically reads incoming form inquiries, drafts a tailored reply with Google Gemini, and sends it via Gmail (wired to shared Error Alert.json).
+https://github.com/mohammedsamiul49-afk/n8n-automation-portfolio/tree/main/project-2 — Automatically reads incoming form inquiries, drafts a tailored reply with Google Gemini, and sends it via Gmail (wired to shared Error Alert.json).
