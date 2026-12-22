@@ -4,7 +4,7 @@ An automated client inquiry workflow built in **n8n** that reads incoming form s
 
 ## Demo
 
-- **Video file:** [AI INQUIRY RESPONDER.mp4](AI%20INQUIRY%20RESPONDER.mp4)
+- https://github.com/user-attachments/assets/f072cf65-573e-4f55-8b4b-d2a60ecaebe0
 
 > **What's shown:** A live end-to-end test from form submission → Gemini LLM reply generation → Gmail delivery → shared `Error Alert.json` configuration in Workflow Settings.
 
