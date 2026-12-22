@@ -15,7 +15,7 @@ Captures incoming form submissions, logs leads into **Client Leads - Automation 
 
 ### Demo
 ### Demo
-* **Video file:** [project-lead capture.mp4](./project-lead%20capture.mp4) (14.5 MB, privacy-masked)
+- **Demo Video:** [project-lead capture.mp4](project-lead%20capture.mp4) (14.5 MB — click to download; GitHub's web viewer may not render it inline)
 
 ### Repository Contents
 * [project-lead capture.json](./project-lead%20capture.json) — exportable n8n workflow
