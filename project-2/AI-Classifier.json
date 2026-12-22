@@ -1,0 +1,147 @@
+{
+  "name": "AI-Classifier",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Personal Support",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Name"
+            },
+            {
+              "fieldLabel": "Email",
+              "fieldType": "email"
+            },
+            {
+              "fieldLabel": "Message",
+              "fieldType": "textarea"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.8,
+      "position": [
+        0,
+        0
+      ],
+      "id": "e3db002f-2cc6-4449-8e1d-31da5e3e4613",
+      "name": "On form submission",
+      "webhookId": "ae92b79b-aae5-46a3-8326-3d0dec26647d"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "You are a helpful, polite customer support assistant. Acknowledge the customer's inquiry, give a concise and professional reply based only on their message, and let them know a team member will follow up with exact details or numbers shortly. Never say \"I am a large language model\" or mention training data.",
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        224,
+        0
+      ],
+      "id": "0d5061fc-2135-497f-a2e8-0f9704d47755",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        160,
+        208
+      ],
+      "id": "2ac845bd-672f-4731-bd1a-4b1c0ba23154",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "cEKhAOxUOvAV3qEv",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('On form submission').item.json.Email }}",
+        "subject": "=We have received your inquiry  {{ $('On form submission').item.json.Name }}",
+        "message": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.3,
+      "position": [
+        576,
+        0
+      ],
+      "id": "9c24f96b-5a4d-4e5f-8126-eed7b45ce8b9",
+      "name": "Send a message",
+      "webhookId": "70417fbe-bb7f-46dc-8cb0-3117be2300b3",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "N10hxnXwsl6BZfnY",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "errorWorkflow": "CkJwedAbrcAHUzEP",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "2ac7cbf3-4b81-4cc6-9238-cf65227f1272",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "14bb086b2af6f6831952022a6ff1c95957d5c253194e207a2d219f34055bfbfc"
+  },
+  "nodeGroups": [],
+  "id": "QsGIbBla4MaRYBoK",
+  "tags": []
+}
