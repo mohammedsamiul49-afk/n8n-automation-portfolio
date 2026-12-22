@@ -14,7 +14,8 @@ Captures incoming form submissions, logs leads into **Client Leads - Automation 
 4. **Error Alert** — linked in Workflow Settings to notify on failed runs.
 
 ### Demo
-- **Demo Video:** [AI INQUIRY RESPONDER.mp4](AI%20INQUIRY%20RESPONDER.mp4) (2.45 MB — click to download; GitHub's web viewer may not render it inline)
+### Demo
+* **Video file:** [project-lead capture.mp4](./project-lead%20capture.mp4) (14.5 MB, privacy-masked)
 
 ### Repository Contents
 * [project-lead capture.json](./project-lead%20capture.json) — exportable n8n workflow
