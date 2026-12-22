@@ -4,7 +4,7 @@ An automated client inquiry workflow built in **n8n** that reads incoming form s
 
 ## Demo
 
-- **Video file:** [AI INQUIRY RESPONDER.mp4](../AI%20INQUIRY%20RESPONDER.mp4)
+- **Video file:** [AI INQUIRY RESPONDER.mp4](AI%20INQUIRY%20RESPONDER.mp4)
 
 > **What's shown:** A live end-to-end test from form submission → Gemini LLM reply generation → Gmail delivery → shared `Error Alert.json` configuration in Workflow Settings.
 
@@ -23,7 +23,7 @@ An automated client inquiry workflow built in **n8n** that reads incoming form s
 
 ## How to Import & Configure
 
-1. Download [`AI-Classifier.json`](../AI-Classifier.json).
+1. Download [`AI-Classifier.json`](AI-Classifier.json).
 2. In your n8n instance, open a new workflow and select **Import from File**.
 3. Configure your own credentials:
    - **Google Gemini (PaLM) API** on the `Basic LLM Chain` model node.
